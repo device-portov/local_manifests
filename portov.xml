@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <!-- Device Portov -->
+    <remote
+        name="portov"
+        fetch="https://github.com/device-portov" />
+
+    <!-- Device -->
+    <project
+        path="device/motorola/portov"
+        name="device_motorola_portov"
+        remote="portov"
+        revision="17" />
+
+    <project
+        path="device/motorola/sm6450-common"
+        name="device_motorola_sm6450-common"
+        remote="portov"
+        revision="17" />
+
+    <!-- Vendor -->
+    <project
+        path="vendor/motorola/portov"
+        name="vendor_motorola_portov"
+        remote="portov"
+        revision="17" />
+
+    <project
+        path="vendor/motorola/sm6450-common"
+        name="vendor_motorola_sm6450-common"
+        remote="portov"
+        revision="17" />
+
+    <!-- Hardware -->
+    <project
+        path="hardware/motorola"
+        name="hardware_motorola"
+        remote="portov"
+        revision="lineage-24.0" />
+
+    <!-- Dolby -->
+    <project
+        path="hardware/dolby"
+        name="hardware_dolby"
+        remote="portov"
+        revision="17" />
+
+    <!-- Kernel -->
+    <project
+        path="kernel/motorola/sm6450"
+        name="kernel_motorola_sm6450"
+        remote="portov"
+        revision="lineage-24.0" />
+
+    <project
+        path="kernel/motorola/sm6450-modules"
+        name="kernel_motorola_sm6450-modules"
+        remote="portov"
+        revision="lineage-24.0" />
+
+    <project
+        path="kernel/motorola/sm6450-devicetrees"
+        name="kernel_motorola_sm6450-devicetrees"
+        remote="portov"
+        revision="lineage-24.0" />
+
+</manifest>
